@@ -58,4 +58,4 @@ To try it without hardware, run `RT_Main.vi` with Use Hardware off and a Sim Bur
 ![RT front panel](docs/images/rt-front-panel.png)
 
 ---
-Developed by **Saad Khan**, Certified LabVIEW Developer. This is client work shared with permission; client branding and test data have been removed.
+Developed by **Saad Khan**, Certified LabVIEW Developer. 
